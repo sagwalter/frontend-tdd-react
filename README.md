@@ -1,7 +1,3 @@
-# Trabajo Práctico N° 3
-
----
-
 ## Generalidades
 
 Simulador de Pedidos de Cafetería (TDD + React Testing Library + MSW)
@@ -89,10 +85,3 @@ El test de integración (pedidoCompleto.test.tsx) combina la funcionalidad proba
 | zod                         | Validación de esquema        | Valida y analiza datos, utilizada para garantizar que las respuestas de la API o las entradas de formulario sean correctas.   |
 
 ---
-
-## Integrantes Grupo 11
-
-- Jeronimo Baltian Ortiz
-- Marcos Diaz
-- Carlos Alberto Arce
-- Jimena Martinez Arana
